@@ -23,7 +23,7 @@ In this case, please click "Advanced" button, and then you will get this page.
 
 ![firefox-v2](https://user-images.githubusercontent.com/22565449/30356538-901a4168-9807-11e7-8b71-5a2da39995f4.png)
 
-Please click the button "Add Exception" to add myparrotchat.com to the exception list.
+Please click the button "Add Exception" to add https://www.myparrotchat.com to the exception list.
 
 ![firefox3](https://user-images.githubusercontent.com/22565449/30356718-904f6b76-9808-11e7-9d7a-d2919279c370.png)
 
