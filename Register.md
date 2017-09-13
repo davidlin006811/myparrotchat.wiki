@@ -1,1 +1,1 @@
-If you visit https://www.myparrotchat.com at the first time, you may experience some security issues because the certificate of this website is a self-generated certificate. For the solution of these issues, please click [this](https://github.com/davidlin006811/myparrotchat/wiki/Troubleshooting) 
+If you visit https://www.myparrotchat.com at the first time, you may experience some security issues because the certificate of this website is a self-generated certificate. To find a solution, please click [Here](https://github.com/davidlin006811/myparrotchat/wiki/Troubleshooting) 
