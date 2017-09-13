@@ -10,3 +10,5 @@
 #### Send content of web page
 #### Open a link in message content
 #### Copy & paste message content
+
+#### [Return](https://github.com/davidlin006811/myparrotchat/wiki/Operation)
