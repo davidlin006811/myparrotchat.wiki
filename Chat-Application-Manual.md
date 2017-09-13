@@ -1,4 +1,5 @@
 ### Content
 
-[Instruction](https://github.com/davidlin006811/myparrotchat/wiki/Troubleshooting)
+#### [Troubleshooting](https://github.com/davidlin006811/myparrotchat/wiki/Troubleshooting)
+#### [Panel Illustration](https://github.com/davidlin006811/myparrotchat/wiki/Instruction)
 
