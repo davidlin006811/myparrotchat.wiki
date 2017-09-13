@@ -1,7 +1,7 @@
 ### Register
 ### Login
 ### Upload avatar
-### Edit Profile
+### Edit profile
 ### Find a friend
 ### View friend information
 ### Invite a friend
