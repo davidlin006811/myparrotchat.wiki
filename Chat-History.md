@@ -1,0 +1,1 @@
+If you are going to review the chat history with someone or in some group
