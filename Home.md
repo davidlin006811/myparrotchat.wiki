@@ -1,1 +1,2 @@
-Welcome to the myparrotchat wiki!
+Welcome to the myparrotchat Manual.
+
