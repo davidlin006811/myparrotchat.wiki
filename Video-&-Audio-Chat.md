@@ -5,3 +5,5 @@
 #### Take a snapshot in a video chat
 #### Initiate an audio chat
 #### Terminate an aduio chat
+
+#### [Return](https://github.com/davidlin006811/myparrotchat/wiki/Operation)
