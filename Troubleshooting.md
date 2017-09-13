@@ -1,5 +1,5 @@
 ### Security Issues
-The certificate of myparrotchat.com is a self-generated SSL certificate. When you visit this site at the first time, you will experience security issues. For Chrome browser, it will prompt the following error:
+1. The certificate of myparrotchat.com is a self-generated SSL certificate. When you visit this site at the first time, you will experience security issues. For Chrome browser, it will prompt the following error:
 
 ![security-v1](https://user-images.githubusercontent.com/22565449/30355734-4005c642-9803-11e7-8709-3b9623386ae7.png)
 
@@ -13,7 +13,9 @@ Please click the link Proceed to www.myparrotchat.com(unsafe). After that, you w
 
 ![security-v4](https://user-images.githubusercontent.com/22565449/30356319-5fd31e0e-9806-11e7-9328-6c932f6387a2.png)
 
-If you use Firefox, you will experience the following issue at the first time visit to myparrotchat.com.
+
+
+2. If you use Firefox, you will experience the following issue at the first time visit to myparrotchat.com.
 
 ![firefox1](https://user-images.githubusercontent.com/22565449/30356443-1476d88c-9807-11e7-8648-e734ad0cb3c5.png)
 
@@ -24,5 +26,5 @@ In this case, please click "Advanced" button, and then you will get this page.
 Please click the button "Add Exception" to add myparrotchat.com to the exception list.
 
 
-
+![firefox3](https://user-images.githubusercontent.com/22565449/30356640-0d122bea-9808-11e7-9568-7d5b662b2e0b.png
 
