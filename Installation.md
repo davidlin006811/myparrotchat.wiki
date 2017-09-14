@@ -51,7 +51,7 @@
    in command line, execute the following commands:
    * mongod
    * node app
-  if you see "server is running on 3000" in command environment, that means the server runs successfully.
+  * if you see "server is running on 3000" in command environment, that means the server runs successfully.
 
 
 
