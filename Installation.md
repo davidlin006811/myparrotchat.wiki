@@ -24,9 +24,12 @@ mailOptions
 
 ![capture4](https://user-images.githubusercontent.com/22565449/30444776-0ab1272a-9952-11e7-90ae-0a4ae52881e1.PNG)
 
-4. Change the link url in routes\users.js. (In this case, my file path is D:\webChat\routes\users.js, and my link)
+4. Change the link url in routes\users.js. (In this case, my file path is D:\webChat\routes\users.js, and my link is http://localhost:3000)
+
+![capture6](https://user-images.githubusercontent.com/22565449/30445665-c25e4fae-9954-11e7-99c3-5d39bd3f87c8.PNG)
 
 ![capture5](https://user-images.githubusercontent.com/22565449/30445554-525117dc-9954-11e7-9972-5e4a31bfa03a.PNG)
+
 
 
 
