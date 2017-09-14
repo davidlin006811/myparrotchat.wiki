@@ -1,5 +1,5 @@
 # Installation
-#### If you need to download this program to test or run this program on a server so that you can establish your own chat web server, please follow the following instruction step by step.
+#### If you need to download this program to test or run this program on local machine as a web server, please follow the below instruction step by step.
 
 ### Prerequisites
     - Node.js (7.10.0+)
@@ -40,7 +40,18 @@
 
 6. Change the server listening port to 3000
 
-![capture10](https://user-images.githubusercontent.com/22565449/30446199-6a4355ce-9956-11e7-8122-72f86b25447b.PNG)
+   ![capture10](https://user-images.githubusercontent.com/22565449/30446199-6a4355ce-9956-11e7-8122-72f86b25447b.PNG)
+
+7. Switch to the command line, execute the following commands:
+   cd webChat
+   npm install
+
+8. Start MongoDB and the application
+ 
+   in command line, execute the following commands:
+   mongod
+   node app
+  if you see "server is running on 3000" in command environment, that means the server runs successfully.
 
 
 
