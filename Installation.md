@@ -16,26 +16,28 @@
 
 3. Edit the file models\email.js. (in this case, the file path is D:\wetChat\models\email.js ), and change the following settings in section smtpTransporter with your OAuth2 user, cleintId, ClientScrect, and refreshToken; Put your email address on mailOptions. In this case, my OAuth2 user and my email address is: davidlin006811@gmail.com.
 
-smtpTransporter settings
+  smtpTransporter settings
 
-![capture2](https://user-images.githubusercontent.com/22565449/30444667-b71ef1dc-9951-11e7-8ea5-53d7705721a7.PNG)
+  ![capture2](https://user-images.githubusercontent.com/22565449/30444667-b71ef1dc-9951-11e7-8ea5-53d7705721a7.PNG)
 
-mailOptions
+  mailOptions
 
-![capture4](https://user-images.githubusercontent.com/22565449/30444776-0ab1272a-9952-11e7-90ae-0a4ae52881e1.PNG)
+  ![capture4](https://user-images.githubusercontent.com/22565449/30444776-0ab1272a-9952-11e7-90ae-0a4ae52881e1.PNG)
 
 4. Change the link url in routes\users.js. (In this case, my file path is D:\webChat\routes\users.js, and my link is http://localhost:3000)
 
-![capture6](https://user-images.githubusercontent.com/22565449/30445665-c25e4fae-9954-11e7-99c3-5d39bd3f87c8.PNG)
+  ![capture6](https://user-images.githubusercontent.com/22565449/30445665-c25e4fae-9954-11e7-99c3-5d39bd3f87c8.PNG)
 
-![capture5](https://user-images.githubusercontent.com/22565449/30445554-525117dc-9954-11e7-9972-5e4a31bfa03a.PNG)
+  ![capture5](https://user-images.githubusercontent.com/22565449/30445554-525117dc-9954-11e7-9972-5e4a31bfa03a.PNG)
 
 5. Change the file path to your folder/uploads in routes\users.js. (In this case, my file path is: /webChat/uploads)
 
 
-![capture8](https://user-images.githubusercontent.com/22565449/30445862-6fb94c9e-9955-11e7-952b-b0ccb96098d4.PNG)
+   ![capture8](https://user-images.githubusercontent.com/22565449/30445862-6fb94c9e-9955-11e7-952b-b0ccb96098d4.PNG)
 
-![capture9](https://user-images.githubusercontent.com/22565449/30445963-be636e06-9955-11e7-84b8-0b5a34db8a17.PNG)
+
+   ![capture9](https://user-images.githubusercontent.com/22565449/30446022-f18723b8-9955-11e7-8aef-1b472e9b7eb8.PNG)
+
 
 
 
