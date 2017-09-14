@@ -43,14 +43,14 @@
    ![capture10](https://user-images.githubusercontent.com/22565449/30446199-6a4355ce-9956-11e7-8122-72f86b25447b.PNG)
 
 7. Switch to the command line, execute the following commands:
-   cd webChat
-   npm install
+   * cd webChat 
+   * npm install
 
 8. Start MongoDB and the application
  
    in command line, execute the following commands:
-   mongod
-   node app
+   * mongod
+   * node app
   if you see "server is running on 3000" in command environment, that means the server runs successfully.
 
 
