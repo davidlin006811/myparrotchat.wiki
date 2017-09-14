@@ -6,4 +6,3 @@ When you visit  https://www.myparrotchat.com at the first time, you need to regi
 
 After you finish the form and click sign up button, the system will send an validation email to your mailbox. Please click the verify button to verify your email address.
 
-![capture14](https://user-images.githubusercontent.com/22565449/30448497-e1bb9cf0-995c-11e7-82e5-6d78ec6f745e.PNG)
