@@ -38,6 +38,11 @@
 
    ![capture9](https://user-images.githubusercontent.com/22565449/30446022-f18723b8-9955-11e7-8aef-1b472e9b7eb8.PNG)
 
+6. Change the server listening port to 3000
+
+![capture10](https://user-images.githubusercontent.com/22565449/30446199-6a4355ce-9956-11e7-8122-72f86b25447b.PNG)
+
+
 
 
 
