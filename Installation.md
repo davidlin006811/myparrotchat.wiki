@@ -12,4 +12,6 @@
 
 2. Unzip the files and folders to your target folder (in this case, I copy this file to D:\webChat folder);
 
+![capture](https://user-images.githubusercontent.com/22565449/30444210-222ebf36-9950-11e7-9748-448ffc3e09f0.PNG)
+
 
