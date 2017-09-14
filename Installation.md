@@ -24,6 +24,8 @@ mailOptions
 
 ![capture4](https://user-images.githubusercontent.com/22565449/30444776-0ab1272a-9952-11e7-90ae-0a4ae52881e1.PNG)
 
+4. Change the url path in routes\users.js. (In this case, my file path is D:\webChat\routes\users.js)
 
+![capture5](https://user-images.githubusercontent.com/22565449/30445453-f83fb230-9953-11e7-9cab-308d99a0f43a.PNG)
 
 
