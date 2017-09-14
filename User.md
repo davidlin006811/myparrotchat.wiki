@@ -1,4 +1,4 @@
-#### Register
+#### [Register](https://github.com/davidlin006811/myparrotchat/wiki/Register)
 #### Login
 #### Logout
 #### Profile setting
