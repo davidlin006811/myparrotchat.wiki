@@ -4,14 +4,26 @@
 ### Prerequisites
     - Node.js (7.10.0+)
     - Mongo db (3.4.4+)
-    - Create an OAugth2 user for you email so that the application can use your mailbox to send emails to the register 
+    - Create an OAugth2 user for you mailbox so that the application can use your mailbox to send emails to the register 
       users. You will get clientId, ClientSecret and refreshToken after you create your OAugth2 user successfully. 
 
 ### Installation
 1.  Visit my repository davidlin006811/myparrotchat, select git-pages branch, click on the button Clone or download or use SSH git@github.com:davidlin006811/myparrotchat.git.
 
-2. Unzip the files and folders to your target folder (in this case, I copy this file to D:\webChat folder);
+2. Unzip the files and folders to your target folder (in this case, I copy the files and subfolders to D:\webChat folder);
 
 ![capture](https://user-images.githubusercontent.com/22565449/30444210-222ebf36-9950-11e7-9748-448ffc3e09f0.PNG)
+
+3. Edit the file models\email.js. (in this case, the file path is D:\wetChat\models\email.js ), and change the following settings in section smtpTransporter with your OAuth2 user, cleintId, ClientScrect, and refreshToken; Put your email address on mailOptions. In this case, my email address is: davidlin006811@gmail.com.
+
+smtpTransporter settings
+
+![capture2](https://user-images.githubusercontent.com/22565449/30444667-b71ef1dc-9951-11e7-8ea5-53d7705721a7.PNG)
+
+mailOptions
+
+![capture4](https://user-images.githubusercontent.com/22565449/30444776-0ab1272a-9952-11e7-90ae-0a4ae52881e1.PNG)
+
+
 
 
