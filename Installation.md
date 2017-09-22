@@ -1,11 +1,11 @@
 # Installation
-#### If you need to download this program to test or run this program on local machine as a web server, please follow the below instruction step by step.
+#### If you need to download this program to test or run this program on a local machine as a web server, please follow the below instruction step by step.
 
 ### Prerequisites
     - Node.js (7.10.0+)
     - Mongo db (3.4.4+)
-    - Create an OAugth2 client for you mailbox so that the application can use your mailbox to send emails to the register 
-      users. You will get clientId, ClientSecret and refreshToken after you create your OAugth2 user successfully. 
+    - Create an OAugth2 client for your mailbox so that the application can use your mailbox to send emails to the register 
+      users. You will get clientId, ClientSecret and refreshToken after you create your OAugth2 client successfully. 
 
 ### Installation
 1.  Visit my repository davidlin006811/myparrotchat, select git-pages branch, click on the button Clone or download or use SSH git@github.com:davidlin006811/myparrotchat.git.
@@ -14,7 +14,7 @@
 
 ![capture](https://user-images.githubusercontent.com/22565449/30444210-222ebf36-9950-11e7-9748-448ffc3e09f0.PNG)
 
-3. Edit the file models\email.js. (in this case, the file path is D:\wetChat\models\email.js ), and change the following settings in section smtpTransporter with your OAuth2 user, cleintId, ClientScrect, and refreshToken; Put your email address on mailOptions. In this case, my OAuth2 user and my email address is: davidlin006811@gmail.com.
+3. Edit the file models\email.js. (in this case, the file path is D:\wetChat\models\email.js ), and change the following settings in section smtpTransporter with your OAuth2 user, cleintId, ClientScrect, and refreshToken; Put your email address on mailOptions. In this case, my email address is davidlin006811@gmail.com.
 
   smtpTransporter settings
 
