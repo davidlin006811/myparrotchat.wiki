@@ -18,7 +18,7 @@
 
   smtpTransporter settings
 
-  ![mail](https://user-images.githubusercontent.com/22565449/30834261-580f6e60-a220-11e7-97ad-a99a7adb1bc7.PNG)
+  ![mail](https://user-images.githubusercontent.com/22565449/30834535-7fbdf1f6-a221-11e7-870f-3c2f09332dbf.PNG)
 
 
   mailOptions
