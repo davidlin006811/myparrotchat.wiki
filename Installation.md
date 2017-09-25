@@ -50,7 +50,7 @@
 8. Start MongoDB and the application
  
    in command line, execute the following commands:
-   * mongod
+   * mongod (if your system is Linux, please execute the command: sudo service monogd start)
    * node app
   * if you see "server is running on 3000" in command environment, that means the server runs successfully.
 
