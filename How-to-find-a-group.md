@@ -5,5 +5,5 @@ In the group panel, click "Search for group". In the search bar, enter the group
 ![findgroup3](https://user-images.githubusercontent.com/22565449/30828776-c311afe8-a20c-11e7-94dd-29240bbcf0ae.PNG) 
 
 You can click "Invite" button to invite someone you going to connect.
-Click [here](https://github.com/davidlin006811/myparrotchat/blob/git-pages/README.md) to back to readMe
+### [Back to README](https://github.com/davidlin006811/myparrotchat/tree/git-pages)
 
