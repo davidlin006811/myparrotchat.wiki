@@ -31,7 +31,7 @@
 
   ![capture5](https://user-images.githubusercontent.com/22565449/30445554-525117dc-9954-11e7-9972-5e4a31bfa03a.PNG)
 
-5. Change the file path to your folder/uploads in routes\users.js. (In this case, my file path is: /webChat/uploads)
+5. Change the file path to your application folder/uploads in routes\users.js. (In this case, my file path is: /webChat/uploads)
 
 
    ![capture8](https://user-images.githubusercontent.com/22565449/30445862-6fb94c9e-9955-11e7-952b-b0ccb96098d4.PNG)
