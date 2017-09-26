@@ -4,4 +4,4 @@ In user panel, click "Search for people". In the search bar, enter the user's us
 ![user1](https://user-images.githubusercontent.com/22565449/30835430-08a1bb48-a226-11e7-88b7-1614caa2d46f.PNG)
 #### You can click the button "Invite People" to invite me.
 
-Click [here](https://github.com/davidlin006811/myparrotchat/blob/git-pages/README.md) to back to readMe
+### [Back to README](https://github.com/davidlin006811/myparrotchat/tree/git-pages) 
