@@ -9,4 +9,4 @@ After you finish the form and click sign up button, the system will send an vali
 ![capture15](https://user-images.githubusercontent.com/22565449/30841443-72a045fe-a24a-11e7-81be-3c8b779c45d8.PNG)
 ![capture16](https://user-images.githubusercontent.com/22565449/30841447-769c3d66-a24a-11e7-9d10-2622d5c30a9a.PNG)
 
-### [Return to README](https://github.com/davidlin006811/myparrotchat/tree/git-pages)
+### [Back to README](https://github.com/davidlin006811/myparrotchat/tree/git-pages)
