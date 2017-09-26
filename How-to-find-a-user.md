@@ -7,5 +7,5 @@ In user panel, click "Search for people". In the search bar, enter the user's us
 #### You can click the button "Invite People" to invite me.
 
 * ### Find a user in a group
-Please click [here](https://github.com/davidlin006811/myparrotchat/wiki/How-to-find-a-group-&-group-members) for finding a user in a group
+Please click [here](https://github.com/davidlin006811/myparrotchat/wiki/How-to-find-a-group-&-group-members) to find a user in a group
 ### [Back to README](https://github.com/davidlin006811/myparrotchat/tree/git-pages) 
