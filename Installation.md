@@ -15,7 +15,7 @@
 ![capture](https://user-images.githubusercontent.com/22565449/30444210-222ebf36-9950-11e7-9748-448ffc3e09f0.PNG)
 
 3. Edit the file models\email.js. (in this case, the file path is D:\wetChat\models\email.js ), and change the following settings in section smtpTransporter with your OAuth2 user, cleintId, ClientScrect, and refreshToken; Put your email address on mailOptions. In this case, my email address is davidlin006811@gmail.com. 
-#### Please pay attention to the line number in my screenshot. It can help you find the settings quickly.
+#### Please pay attention to the line number on the screenshot. It can help you find the settings quickly.
 
   smtpTransporter settings
 
