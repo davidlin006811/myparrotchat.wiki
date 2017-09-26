@@ -8,4 +8,4 @@ If you forget your password, click Forget Password link, you will get the follow
 ### Enter the new password and click confirm. Now, you can log in with the new password.
 
 ![forgetpassowrd5](https://user-images.githubusercontent.com/22565449/30842782-c223bc20-a252-11e7-9271-48e47d3aaab5.PNG)
-### [Return](https://github.com/davidlin006811/myparrotchat/tree/git-pages)
+### [Back to README](https://github.com/davidlin006811/myparrotchat/tree/git-pages)
