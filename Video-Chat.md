@@ -7,7 +7,7 @@
 ![video6](https://user-images.githubusercontent.com/22565449/30864478-ba39d9d2-a2a1-11e7-953e-b73d436d55a7.PNG)
 #### and then you can select and download these photos(just simply click on the photo you want to download)
 ![video11](https://user-images.githubusercontent.com/22565449/30864706-6472a85c-a2a2-11e7-9c06-0c9c6d266f7f.PNG)
-#### To end the video chat, click the close button to close media chat window, and the video chat will end.
+#### To end the video chat, click the close button to close media chat window.
 ### [Back to README](https://github.com/davidlin006811/myparrotchat/tree/git-pages)
 
 
